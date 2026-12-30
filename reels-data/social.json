@@ -5,7 +5,19 @@
       "ch_mya0ttn2_bae5008b6a"
     ]
   },
-  "comments": {},
+  "comments": {
+    "reel_mya0v4u7_a6e7d2d025": [
+      {
+        "id": "cmt_mya13d31_8508c246",
+        "authorUid": "ch_mya0ttn2_bae5008b6a",
+        "authorHandle": "debasis",
+        "authorName": "debasis",
+        "authorAvatar": "/api/reels/logo/logo_ch_mya0ttn2_bae5008b6a_165d9787.jpg",
+        "text": "nice",
+        "createdAtMs": 1798628707837
+      }
+    ]
+  },
   "follows": {},
   "bookmarks": {}
 }

@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "channels": [
+    {
+      "id": "ch_mya0ttn2_bae5008b6a",
+      "handle": "debasis",
+      "handleKey": "debasis",
+      "displayName": "debasis",
+      "photoUrl": "/api/reels/logo/logo_ch_mya0ttn2_bae5008b6a_165d9787.jpg",
+      "logoFileName": "logo_ch_mya0ttn2_bae5008b6a_165d9787.jpg",
+      "bio": "free app",
+      "verified": false,
+      "passwordSalt": "c38872a306545aa7a95c3d29c8624b4c",
+      "passwordHash": "359343913c02c91b2e3ad45a40737059308b096b47d43215368bd656e46001f617b2bc098397a7400b3aa494858b6ad44fde5b078bf9fdebf6dd7a8002500757",
+      "createdAtMs": 1798628264729,
+      "updatedAtMs": 1798628264729
+    }
+  ]
+}
